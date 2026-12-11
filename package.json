@@ -17,7 +17,7 @@
     "worker:test": "vitest run worker"
   },
   "dependencies": {
-    "@fontsource-variable/bricolage-grotesque": "5.3.0",
+    "@fontsource-variable/bricolage-grotesque": "5.3.1",
     "@fontsource-variable/plus-jakarta-sans": "5.3.0",
     "leaflet": "^1.9.4"
   },
